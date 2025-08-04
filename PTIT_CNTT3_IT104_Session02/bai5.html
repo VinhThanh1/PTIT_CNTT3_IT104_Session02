@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        const phoneBooks = [];
+        function addContact(name, phone, email) {
+            const contact = {
+                name: name,
+                phone: phone,
+                email: email
+            }
+            phoneBooks.push(contact);
+            console.log(`Đã thêm liên hệ: ${name}`);
+        }
+
+        function displayContact() {
+            console.log("DANH BẠ ĐIỆN THOẠI:");
+            phoneBooks.forEach((contact) => {
+                console.log(`Tên: ${contact.name}, SĐT: ${contact.phone}, Email: ${contact.email}`);
+            });
+        }
+
+        addContact("Nguyễn Văn A", "0901234567", "a@example.com");
+        addContact("Trần Thị B", "0912345678", "b@example.com");
+
+        displayContact();
+
+    </script>
+</body>
+</html>
